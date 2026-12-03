@@ -4,8 +4,17 @@
   "description": "Volto addon for Google Analytics integration",
   "main": "src/index.js",
   "repository": "https://github.com/collective/volto-google-analytics.git",
+  "bugs": "https://github.com/collective/volto-google-analytics/issues",
   "author": "collective",
+  "homepage": "https://github.com/collective/volto-google-analytics#readme",
   "license": "MIT",
+  "keywords": [
+    "volto-addon",
+    "volto",
+    "plone",
+    "react",
+    "analytics"
+  ],
   "scripts": {
     "i18n": "rm -rf build/messages && NODE_ENV=production i18n --addon",
     "release": "release-it"

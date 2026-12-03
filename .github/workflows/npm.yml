@@ -64,13 +64,14 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "dist-tag=$dist_tag" >> "$GITHUB_OUTPUT"
 
-      - name: Prepare package
-        run: |
+      # Uncomment this if any of the preparation below is needed
+      # - name: Prepare package
+      #   run: |
           # README lives at the repo root; release-it used to copy it in locally.
-          cp ../../README.md ./README.md
+          # cp ../../README.md ./README.md
           # devDependencies use the pnpm `workspace:` protocol, which npm cannot
           # publish and consumers never need.
-          npm pkg delete devDependencies
+          # npm pkg delete devDependencies
 
       - name: Publish to npm
         env:
